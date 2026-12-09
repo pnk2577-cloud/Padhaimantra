@@ -1,0 +1,6 @@
+{
+  "name": "Padhaimantra",
+  "description": "CBSE Class VI–XII Student & Teacher Academic Portal with NEP 2020 resources, JEE/NEET prep, regional languages, and live CBSE auto-updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
